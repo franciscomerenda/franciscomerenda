@@ -1,6 +1,6 @@
 # Francisco Merenda
 
-**Game Developer | Gameplay & Multiplayer Programming**
+**Software Engineering | Game Developer | Gameplay & Multiplayer**
 
 I’m based in Argentina and close to completing my Computer Engineering degree.
 
