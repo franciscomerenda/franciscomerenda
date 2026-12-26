@@ -67,7 +67,6 @@ I’m **open to game development roles** and happy to work with any engine.
 <img src="assets/icons/bruno.svg" width="36" height="36" alt="Bruno" title="Bruno">
 <img src="assets/icons/sonarqube.svg" width="36" height="36" alt="SonarQube" title="SonarQube">
 <br>
-<kbd>Unit&nbsp;Testing</kbd> <kbd>Integration Testing</kbd>
 </td>
 </tr>
 </table>
