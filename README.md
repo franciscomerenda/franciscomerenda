@@ -8,7 +8,7 @@ What I love about multiplayer games is how different two matches can feel on the
 
 I’m **open to game development roles** and happy to work with any engine.
 
-![Imagen](https://github.com/franciscomerenda/franciscomerenda/blob/main/assets/Mario.gif)
+![Imagen](https://github.com/franciscomerenda/franciscomerenda/blob/main/assets/gifs/Mario.gif)
 
 ## Technologies & Tools
 
